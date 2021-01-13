@@ -11,3 +11,8 @@
 working-directory: /home/ec2-user/sbbet
 command: /bin/sh deploy.sh
 </pre></code>
+
+當ec2 build完docker image並啟動後  
+自動更版就完成  
+
+http://54.168.123.120:8080/swagger-ui/
