@@ -10,3 +10,6 @@ api文件部分使用springfox-boot-starter
 但相較之下controller的程式碼就會多一大包  
 
 http://127.0.0.1:8080/swagger-ui/
+
+AWS上位置  
+http://54.168.123.120:8080/swagger-ui/
