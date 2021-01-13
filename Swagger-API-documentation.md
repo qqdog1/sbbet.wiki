@@ -9,6 +9,10 @@ api文件部分使用springfox-boot-starter
 減少開發在修改API後還有一次修改文件的工  
 但相較之下controller的程式碼就會多一大包  
 
+另外使用這個方式  
+可以直接在swagger上的try it out直接使用api  
+可以直接使用所有api  
+
 http://127.0.0.1:8080/swagger-ui/
 
 AWS上位置  
