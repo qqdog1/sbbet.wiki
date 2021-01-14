@@ -1,4 +1,4 @@
-本範例使用github actions完成auto build and deploy  
+本範例使用[github actions](https://github.com/qqdog1/sbbet/actions)完成auto build and deploy  
 於對應位置[(/.github/workflows/maven.yml)](https://github.com/qqdog1/sbbet/blob/main/.github/workflows/maven.yml)新增設定檔，github就會幫忙執行工作  
 
 上述設定檔中  
